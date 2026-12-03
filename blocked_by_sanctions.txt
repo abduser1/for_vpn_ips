@@ -39,7 +39,6 @@ downloadcenter.intel.com
 driverpack.intel.com
 signin.intel.com
 
-
 #gemini.google.com
 gemini.google.com
 34.0.0.0/15
@@ -231,7 +230,6 @@ e17686.dsca.akamaiedge.net
 52.55.31.139
 18.235.151.71
 184.194.121.21
-
 
 # === 3D Warehouse / SketchUp (AWS / CloudFront связанные подсети) ===
 # Большинство — Amazon AWS диапазоны, используемые SketchUp CDN
@@ -457,8 +455,6 @@ notionusercontent.com
 secure.notion-static.com
 audioprocessor.www.notion.so
 
-
-
 # === D5 Render / Cloudflare / Google связанные ===
 d5render.com
 www.d5render.com
@@ -585,7 +581,6 @@ fritzhansen.com
 d2cbqpmhv5w176.cloudfront.net
 2050.coffee
 urban-export.ildar.space
-
 
 ezgif.com
 www.ezgif.com
