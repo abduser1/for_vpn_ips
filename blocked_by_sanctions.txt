@@ -747,7 +747,18 @@ instagram.com
 www.instagram.com
 web.whatsapp.com
 #======================
-
+pinterest.com
+www.pinterest.com
+ru.pinterest.com
+api.pinterest.com
+accounts.pinterest.com
+auth.pinterest.com
+ct.pinterest.com
+trk.pinterest.com
+pinimg.com
+i.pinimg.com
+s.pinimg.com
+v.pinimg.com
 
 #=====================================================================#
 # КОНЕЦ СПИСКА
