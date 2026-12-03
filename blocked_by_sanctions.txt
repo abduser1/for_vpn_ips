@@ -481,6 +481,7 @@ www.flaticon.com
 contributor.freepik.com
 blastation.com
 id.magnific.com
+www.magnific.com
 magnific.com
 23.72.0.0/13
 api.magnific.com
@@ -490,6 +491,7 @@ api.freepikcompany.com
 id.freepikcompany.com
 auth.magnific.com
 challenges.cloudflare.com
+62.115.252.0/24
 80.239.138.0/24
 23.48.0.0/19
 184.24.0.0/14
