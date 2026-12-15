@@ -530,6 +530,8 @@ rvtconvert.com
 cdn.jsdelivr.net
 td.telegram.org
 en.balsan.com
+#ovh-cloud
+5.39.65.0/24
 
 static.discord.com
 www.discord.com
