@@ -529,6 +529,7 @@ www.mainadv.com
 rvtconvert.com
 cdn.jsdelivr.net
 td.telegram.org
+en.balsan.com
 
 static.discord.com
 www.discord.com
