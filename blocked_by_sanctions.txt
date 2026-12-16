@@ -533,13 +533,6 @@ en.balsan.com
 #ovh-cloud
 5.39.65.0/24
 
-ubnt.com
-www.ubnt.com
-fw-download.ubnt.com
-weighted-fw-download.ubnt.com
-fw-download.ubnt.com.cdn.cloudflare.net
-dl.ui.com
-
 # Ubiquiti firmware — Cloudflare
 104.18.12.0/23
 
