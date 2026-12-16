@@ -533,6 +533,13 @@ en.balsan.com
 #ovh-cloud
 5.39.65.0/24
 
+ubnt.com
+www.ubnt.com
+fw-download.ubnt.com
+weighted-fw-download.ubnt.com
+fw-download.ubnt.com.cdn.cloudflare.net
+dl.ui.com
+
 static.discord.com
 www.discord.com
 www.canva.com
